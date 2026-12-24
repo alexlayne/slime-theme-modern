@@ -2,7 +2,7 @@
     "name": "slime",
     "displayName": "Slime Theme",
     "description": "Modernized fork of Slime, a VS Code port of Steve Lombardi's Atom theme",
-    "version": "4.0.0",
+    "version": "4.1.0",
     "publisher": "alexlayne",
     "author": "Alex Layne",
     "repository": {

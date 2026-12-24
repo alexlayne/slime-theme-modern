@@ -39,7 +39,7 @@ This fork isn't published to the Marketplace. To install it, build the extension
 git clone https://github.com/alexlayne/slime-theme-modern.git
 cd slime-theme-modern
 npx @vscode/vsce package --skip-license
-code --install-extension slime-4.0.0.vsix
+code --install-extension slime-4.1.0.vsix
 ```
 
 Then pick **Slime** from **Preferences: Color Theme**, or set it in `settings.json`:
