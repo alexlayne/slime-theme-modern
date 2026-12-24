@@ -72,20 +72,23 @@ The font is [IBM Plex Mono](https://github.com/IBM/plex).
 ### Workbench
 ![Workbench](screenshots/screenshot.png)
 
+### TypeScript
+<img src="screenshots/ts.png" alt="TypeScript" width="720">
+
+### JavaScript
+<img src="screenshots/js.png" alt="JavaScript" width="720">
+
+### Rust
+<img src="screenshots/rust.png" alt="Rust" width="720">
+
+### Go
+<img src="screenshots/go.png" alt="Go" width="720">
+
 ### HTML
-<img src="screenshots/html.png" alt="HTML" width="690">
+<img src="screenshots/html.png" alt="HTML" width="720">
 
 ### SCSS
-<img src="screenshots/scss.png" alt="SCSS" width="624">
-
-### JS
-<img src="screenshots/js.png" alt="JS" width="600">
-
-### TypeScript
-<img src="screenshots/ts.png" alt="TypeScript" width="600">
-
-### PHP
-<img src="screenshots/php.png" alt="PHP" width="738">
+<img src="screenshots/scss.png" alt="SCSS" width="720">
 
 ## Credits
 
