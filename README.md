@@ -33,14 +33,10 @@ The original hasn't been updated since early 2020, and VS Code has added a lot o
 
 ## Install
 
-This fork isn't published to the Marketplace. To install it, build the extension and install the `.vsix`:
+This fork isn't published to the Marketplace. Download the `.vsix` file from the [latest release](https://github.com/alexlayne/slime-theme-modern/releases/latest), then install it in either of these ways:
 
-```bash
-git clone https://github.com/alexlayne/slime-theme-modern.git
-cd slime-theme-modern
-npx @vscode/vsce package --skip-license
-code --install-extension slime-4.1.0.vsix
-```
+- In VS Code, run **Extensions: Install from VSIX...** from the Command Palette and choose the file.
+- In a terminal, run `code --install-extension` followed by the path to the file.
 
 Then pick **Slime** from **Preferences: Color Theme**, or set it in `settings.json`:
 
@@ -49,6 +45,16 @@ Then pick **Slime** from **Preferences: Color Theme**, or set it in `settings.js
 ```
 
 The extension ID is `alexlayne.slime`, so it installs alongside the original Marketplace version (`smlombardi.slime`) rather than replacing it. You can have both installed and pick either one as your color theme.
+
+### Build from source
+
+```bash
+git clone https://github.com/alexlayne/slime-theme-modern.git
+cd slime-theme-modern
+npx @vscode/vsce package --skip-license
+```
+
+This creates a `.vsix` file in the project folder, which you can install as described above.
 
 ## Italic comments
 
