@@ -560,13 +560,12 @@
     {
       "name": "ts decorator",
       "scope": [
-        "entity.name.function.ts",
         "punctuation.decorator.ts",
         "punctuation.decorator",
         "meta.decorator entity.name.function"
       ],
       "settings": {
-        "foreground": "#e0e0e0"
+        "foreground": "#e0ba7d"
       }
     },
     {
@@ -1431,6 +1430,6 @@
     "class.defaultLibrary": "#E6CE64",
     "interface": "#8fc4ce",
     "type": "#8fc4ce",
-    "decorator": "#e0e0e0"
+    "decorator": "#e0ba7d"
   }
 }
