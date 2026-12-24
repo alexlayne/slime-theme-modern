@@ -4,7 +4,7 @@ A dark workbench and syntax theme for [Visual Studio Code](https://code.visualst
 
 **Slime was designed and created by [Steve Lombardi](https://github.com/smlombardi).** This repository is a fork of the original [Slime theme for VS Code](https://github.com/smlombardi/theme-slime), which was itself a port of Steve's [Slime Atom theme](https://github.com/smlombardi/slime).
 
-The original hasn't been updated since early 2020, and VS Code has added a lot of UI and highlighting features since then. This fork only brings the theme up to date: it keeps all of Steve's original colors and fills in what's missing, using the existing Slime palette.
+The original hasn't been updated since early 2020, and VS Code has added a lot of UI and highlighting features since then. This fork brings the theme up to date: it keeps Steve's palette, fills in what's missing, and lightens the colors that were hard to read.
 
 ## What's changed from the original
 
@@ -17,6 +17,8 @@ The original hasn't been updated since early 2020, and VS Code has added a lot o
 - Panel and terminal, tabs (active-tab top border, hover, pinned), and status bar items
 - Dropdowns, checkboxes, input validation, buttons, and keybinding labels
 - Notifications, quick input, breadcrumbs, settings editor, and git/testing decorations
+
+**Contrast.** Low-contrast text and syntax colors, such as comments, line numbers, and the status bar, are lighter versions of the originals. Most text now meets the WCAG AA ratio of 4.5:1, and deliberately quiet items like inactive line numbers meet 3:1.
 
 **Semantic highlighting.** VS Code now uses semantic tokens for TypeScript and JavaScript, which can override TextMate rules. The theme enables semantic highlighting and pins the tokens that would otherwise lose their Slime color: parameters (italic), object-literal keys, type parameters, enum members, interfaces, and types.
 
@@ -65,25 +67,25 @@ Comments are italic by default. To turn this off, or to apply it under any other
 
 ## Screenshots
 
-These screenshots are from the original theme. Syntax colors are unchanged, but some newer UI elements are now themed as well.
+The font is [IBM Plex Mono](https://github.com/IBM/plex).
 
 ### Workbench
 ![Workbench](screenshots/screenshot.png)
 
 ### HTML
-![HTML](screenshots/html.png)
+<img src="screenshots/html.png" alt="HTML" width="690">
 
 ### SCSS
-![SCSS](screenshots/scss.png)
+<img src="screenshots/scss.png" alt="SCSS" width="624">
 
 ### JS
-![JS](screenshots/js.png)
+<img src="screenshots/js.png" alt="JS" width="600">
 
 ### TypeScript
-![TypeScript](screenshots/ts.png)
+<img src="screenshots/ts.png" alt="TypeScript" width="600">
 
 ### PHP
-![PHP](screenshots/php.png)
+<img src="screenshots/php.png" alt="PHP" width="738">
 
 ## Credits
 
